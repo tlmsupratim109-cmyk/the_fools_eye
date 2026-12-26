@@ -9,6 +9,6 @@ Basic Python, Functions, Pandas, NumPy, Matplotlib, Turtle Graphics, Important D
 
 ## Authors
 - Supratim Ghosh, Department of Mathematics, Tripura University(mail-tlmsupratim109@gmail.com)
-- Subroto Bhowmik, Instructor, Department of Mathematics, Tripura University
+- Subrata Bhowmik, Instructor, Department of Mathematics, Tripura University
 
 © 2026 the authors. All rights reserved.

@@ -8,7 +8,7 @@ Python practical programs with outputs (MAT709, 1st semester elective).
 Basic Python, Functions, Pandas, NumPy, Matplotlib, Turtle Graphics, Important Data Visualizations.
 
 ## Authors
-- Supratim Ghosh, Department of Mathematics, Tripura University
+- Supratim Ghosh, Department of Mathematics, Tripura University(mail-tlmsupratim109@gmail.com)
 - Subroto Bhowmik, Instructor, Department of Mathematics, Tripura University
 
 © 2026 the authors. All rights reserved.
